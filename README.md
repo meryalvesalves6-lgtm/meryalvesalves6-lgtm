@@ -1,6 +1,6 @@
 # Olá! 👋 Bem-vindo ao meu GitHub
 
-Sou **Meryalves Santos Alves**, estudante de **Sistemas de Informação** apaixonada por tecnologia, inovação e desenvolvimento de soluções com propósito.
+Sou **Merielly dos Santos Alves**, estudante de **Sistemas de Informação** apaixonada por tecnologia, inovação e desenvolvimento de soluções com propósito.
 
 ---
 
